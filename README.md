@@ -39,7 +39,7 @@ Atualmente, atuo na **Plugify Tecnologia**, aplicando competências em otimizaç
 <p align="center">
   <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white" />
   <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" />
-  <img src="https://img.shields.io/badge/Microsoft_Azure-0089D6?style=for-the-badge&logo=microsoft-azure&logoColor=white" />
+ <img src="https://img.shields.io/badge/Azure-0089D6?style=for-the-badge&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI+PHBhdGggZmlsbD0iI2ZmZmZmZiIgZD0iTTEzLjQ4OCAyLjQ0Nkw2LjE2IDE1LjEyN0wxLjk2NSAyMS41NTRoNi4xODhsNS4zMzUtOS4wMzd6bTEuMDg1LjI3NUwxMC43NyA5LjkyOWw1LjU5NyA2LjYzNS0xMS4yMyA0Ljk5aDE2Ljg5OEwxNC41NzMgMi43MjF6Ii8+PC9zdmc+&logoColor=white" />
   <img src="https://img.shields.io/badge/SAP-0FAACC?style=for-the-badge&logo=sap&logoColor=white" />
   <img src="https://img.shields.io/badge/Jira-0052CC?style=for-the-badge&logo=jira&logoColor=white" />
   <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
