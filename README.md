@@ -3,7 +3,7 @@
 </div>
 
 <div align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=19&duration=3000&pause=1000&color=7813a2false&vCenter=true&width=310&lines=Python+%7C+Java+%7C+C;JavaScript+%7C+TypeScript+;SQL+%7C+MySQL+%7C+Azure;SAP+%7C+Jira+%7C+Git" alt="Typing Animation" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=19&duration=3000&pause=1000&color=980ED1&center=true&vCenter=true&width=340&lines=Python+%7C+Java+%7C+C;JavaScript+%7C+TypeScript+;SQL+%7C+MySQL+%7C+Azure;SAP+%7C+Jira+%7C+Git" alt="Typing Animation" />
 </div>
 
 ---
